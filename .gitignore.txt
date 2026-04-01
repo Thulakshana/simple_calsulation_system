@@ -1,0 +1,43 @@
+## Ignore Visual Studio temporary files
+.vs/
+bin/
+obj/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+Debug/
+Release/
+
+## ASP.NET Core
+appsettings.Development.json
+
+## EF Core Migrations snapshot (optional ignore if needed)
+*.db
+*.sqlite
+
+## Logs
+*.log
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Node modules (if React frontend inside project)
+node_modules/
+
+## VS Code
+.vscode/
+
+## Rider
+.idea/
+
+## Publish folder
+publish/
+
+## Secrets
+appsettings.json
